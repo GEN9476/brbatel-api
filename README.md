@@ -2,7 +2,7 @@
 
 ### Documentação das rotas
 Deixei exemplos prontos de chamadas às rotas criadas.
-:link: [Link Documentação API](https://github.com/mrbrunelli/brbatel-api/tree/master/api-docs)
+:link: [Link Documentação API](https://github.com/GEN9476/brbatel-api/tree/master/api-docs)
 
 ### Requisitos
 1. Docker
